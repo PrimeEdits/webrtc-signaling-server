@@ -1,0 +1,16 @@
+{
+  "name": "webrtc-public-signaling-server",
+  "version": "1.0.0",
+  "description": "Public signaling server with short IDs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.17.1",
+    "nanoid": "^3.3.4"
+  },
+  "engines": {
+    "node": "16.x"
+  }
+}
